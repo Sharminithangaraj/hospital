@@ -1,0 +1,76 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Appointment Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./details .css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Patient Appointment Details</h2>
+        <div class="filter-container">
+    <div class="filter-box">
+        <label for="filterDate">Filter by Date:</label>
+        <input type="date" id="filterDate">
+        <button id="filterBtn">Filter</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+</div>
+
+        <div class="table-wrapper">
+            <table id="appointmentTable">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Doctor Name</th>
+                        <th>Speciality</th>
+                        <th>Patient Name</th>
+                        <th>Date</th>
+                        <th>Contact</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                 
+                </tbody>
+            </table>
+        </div>
+ 
+        
+<nav aria-label="Page navigation example">
+    <ul class="pagination" id="pagination">
+        <li class="page-item">
+            <a class="page-link" href="#" id="prevBtn">Previous</a>
+        </li>
+
+        <li class="page-item">
+            <a class="page-link page-number active" href="#">1</a>
+        </li>
+
+        <li class="page-item">
+            <a class="page-link page-number" href="#">2</a>
+        </li>
+
+        <li class="page-item">
+            <a class="page-link page-number" href="#">3</a>
+        </li>
+
+        <li class="page-item">
+            <a class="page-link" href="#" id="nextBtn">Next</a>
+        </li>
+    </ul>
+</nav>
+
+
+       
+
+        <button class="home-btn" onclick="goHome()">Back To Home</button>
+    </div>
+
+    <script src="./details.js"></script>
+</body>
+</html> 
+<!-- final -->
+ 

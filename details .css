@@ -1,0 +1,179 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #0f4c75, #3282b8);
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0f4c75;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+thead {
+    background: #0f4c75;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #f2f8ff;
+}
+
+.pagination {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination button {
+    padding: 6px 15px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 6px;
+    background: #0f4c75;
+    color: white;
+    cursor: pointer;
+}
+
+.pagination button:hover {
+    background: #3282b8;
+}
+
+#pageNumber {
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.home-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: none;
+    background: #3282b8;
+    color: white;
+    cursor: pointer;
+}
+
+.home-btn:hover {
+    background: #0f4c75;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.page-item {
+    display: inline-block;
+}
+
+.page-link {
+    display: block;
+    padding: 8px 14px;
+    border: 1px solid #0d6efd;
+    color: #0d6efd;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.page-link:hover {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.page-link.active {
+    background-color: #0d6efd;
+    color: white;
+} 
+ 
+/* Filter Section Styling */
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.filter-box {
+    background: #f4f6f9;
+    padding: 12px 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.filter-box label {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.filter-box input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 8px;
+}
+
+.filter-box button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#filterBtn {
+    background-color: #007bff;
+    color: white;
+}
+
+#filterBtn:hover {
+    background-color: #0056b3;
+}
+
+#resetBtn {
+    background-color: #6c757d;
+    color: white;
+}
+
+#resetBtn:hover {
+    background-color: #545b62;
+}
